@@ -1,0 +1,14 @@
+data/raw/
+data/raw_pdfs/
+data/embeddings/
+data/financial_metrics.db
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf
+venv/
+.venv/
+.conda/
+environments.txt
+database_export.txt

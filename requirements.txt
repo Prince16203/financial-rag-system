@@ -1,0 +1,66 @@
+# ============================================================
+# Financial RAG System — Phase 1 + Phase 2 Requirements
+# Python 3.13.1
+# python >=3.13, <=3.14
+# Install:
+#     pip install -r requirements.txt
+# ============================================================
+
+# ------------------------------------------------------------
+# PDF Parsing
+# ------------------------------------------------------------
+pdfplumber==0.11.4
+
+# ------------------------------------------------------------
+# LangChain (lightweight components only)
+# We intentionally do NOT use:
+#   - langchain
+#   - langchain-community
+# ------------------------------------------------------------
+langchain-core==1.4.8
+langchain-text-splitters==1.1.2
+
+# ------------------------------------------------------------
+# Embeddings
+# sentence-transformers automatically installs compatible
+# versions of torch, transformers, tokenizers, etc.
+# ------------------------------------------------------------
+sentence-transformers==5.6.0
+
+# ------------------------------------------------------------
+# Vector Database
+# ------------------------------------------------------------
+chromadb==1.5.9
+
+# ------------------------------------------------------------
+# Sparse Retrieval (Phase 2)
+# ------------------------------------------------------------
+rank-bm25==0.2.2
+
+# ------------------------------------------------------------
+# Reranking (Phase 2)
+# ------------------------------------------------------------
+cohere==5.20.0
+
+# ------------------------------------------------------------
+# LLM API
+# ------------------------------------------------------------
+groq==1.1.2
+
+# ------------------------------------------------------------
+# Frontend
+# ------------------------------------------------------------
+streamlit==1.58.0
+
+# --- Environment / config ---
+python-dotenv==1.0.1
+
+rank-bm25
+cohere
+langchain-cohere
+sqlalchemy
+langgraph
+langchain-groq
+fastapi uvicorn
+
+ragas datasets langchain-huggingface
